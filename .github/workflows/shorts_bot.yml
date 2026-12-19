@@ -4,7 +4,7 @@ on:
   schedule:
     # Europe/Athens DST-safe cron triggers:
     # Yaz (UTC+3): 16:30 UTC = 19:30 Athens (anime), 17:00 UTC = 20:00 Athens (cartoon3d)
-    # Kis (UTC+2): 17:30 UTC = 19:30 Athens (anime), 18:00 UTC = 20:00 Athens (cartoon3d)
+    Kis (UTC+2): 17:30 UTC = 19:30 Athens (anime), 18:00 UTC = 20:00 Athens (cartoon3d)
     # main.py --slot auto yalnizca Atina 19:30 veya 20:00 penceresinde calisir, digerlerini atlar.
     - cron: "30 16 * * *"
     - cron: "0 17 * * *"
